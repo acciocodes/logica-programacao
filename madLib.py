@@ -1,0 +1,10 @@
+print('Boas vindas ao nosso glorioso jogo de MADLIB')
+
+substantivo = input('Diga um nome: ')
+adjetivo = input('Diga um adjetivo: ')
+verbo = input('Diga um verbo: ')
+objeto = input('Diga um objeto: ')
+profissao = input('Diga uma profissão: ')
+adjetivo2 = input('Diga um adjetivo: ')
+numero = input('Diga um número: ')
+animal = input('Diga um animal: ')
